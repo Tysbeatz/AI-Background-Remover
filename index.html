@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Background Remover Pro</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>AI Background Remover 📸</h2>
+    <span id="status">Photo upload karo shuru karne ke liye</span>
+    
+    <div class="upload-wrapper">
+        <label for="upload" class="custom-upload-btn">Upload Image</label>
+        <input type="file" id="upload" accept="image/*">
+    </div>
+
+    <div class="canvas-container">
+        <canvas id="canvas"></canvas>
+    </div>
+    
+    <div class="controls">
+        <button id="remove-bg" disabled>Remove Background</button>
+        <button id="download-button" disabled>Download PNG</button>
+    </div>
+</div>
+
+    <script src="script.js"></script>
+</body>
+</html>
